@@ -32,44 +32,40 @@ Folgende Widgets sind aktuell verfübar:
     <th>type</th>
     <th>Beschreibung</th>
     <th>Bild</th>
-    <th>Beispiel-Seite</th>
   </tr>
   </thead>
   <tr>
     <td>history</td>
     <td>Firmenhistorie (Timeline)</td>
     <td><img alt="" src="https://raw.githubusercontent.com/northdata/api/master/img/wHistory.png" style="width: 215px;"></td>
-    <td><a href="https://www.northdata.de/widgetTestHistory.html">https://www.northdata.de/widgetTestHistory.html</a> </td>
+</td>
   </tr>
   <tr>
     <td>graph</td>
     <td>Netzwerk einer Firma oder Person`</td>
     <td><img alt="" src="image_3.png" style="width: 215px"></td>
-    <td><a href="https://www.northdata.de/widgetTestGraph.html">https://www.northdata.de/widgetTestGraph.html</a> </td>
   </tr>
   <tr>
     <td>pubTable</td>
     <td>Publikationen einer Firma oder Person</td>
     <td><img alt="" src="image_4.png" style="width: 215px"></td>
-    <td><a href="https://www.northdata.de/widgetTestPubTable.html">https://www.northdata.de/widgetTestPubTable.html</a>< </td>
+</td>
   </tr>
   <tr>
     <td>barChart</td>
     <td>Balkendiagramm für finanzielle Kennzahlen</td>
     <td><img alt="" src="wBarChart.png" style="width: 215px"></td>
-    <td><a href="https://www.northdata.de/widgetTestBarChart.html">https://www.northdata.de/widgetTestBarChart.html</a></td>
+</td>
   </tr>
   <tr>
     <td>sheet</td>
     <td>Tabellarische Darstellung der Bilanz oder GuV</td>
     <td><img alt="" src="image_6.png" style="width: 215px"></td>
-    <td><a href="https://www.northdata.de/widgetTestSheet.html">https://www.northdata.de/widgetTestSheet.html</a></td>
   </tr>
   <tr>
     <td>financials</td>
     <td>Tabelle mit finanziellen Kennzahlen</td>
     <td><img alt="" src="image_7.png" style="width: 215px"></td>
-    <td><a href="https://www.northdata.de/widgetTestFinancials.html">https://www.northdata.de/widgetTestFinancials.html</a> </td>
   </tr>
   <tr>
     <td>drillDown</td>
