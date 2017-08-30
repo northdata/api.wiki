@@ -1,4 +1,4 @@
-![image alt text](image_0.png)
+![](https://raw.githubusercontent.com/northdata/api/master/img/logo.png)
 
 # North Data Widget API 
 
