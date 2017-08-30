@@ -1,5 +1,3 @@
-![](https://raw.githubusercontent.com/northdata/api/master/img/logo.png)
-
 # North Data Widget API 
 
 Zur Einbindung der Visualisierungen (interaktiven Grafiken) von North Data. 
@@ -40,7 +38,7 @@ Folgende Widgets sind aktuell verfübar:
   <tr>
     <td>history</td>
     <td>Firmenhistorie (Timeline)</td>
-    <td><img alt="" src="image_2.png" style="width: 215px;"></td>
+    <td><img alt="" src="https://raw.githubusercontent.com/northdata/api/master/img/wHistory.png" style="width: 215px;"></td>
     <td><a href="https://www.northdata.de/widgetTestHistory.html">https://www.northdata.de/widgetTestHistory.html</a> </td>
   </tr>
   <tr>
